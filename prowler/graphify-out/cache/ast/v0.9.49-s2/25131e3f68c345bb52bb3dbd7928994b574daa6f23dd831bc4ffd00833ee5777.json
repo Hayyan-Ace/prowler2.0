@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_sns_sns_subscription_not_using_http_endpoints_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/sns/sns_subscription_not_using_http_endpoints/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

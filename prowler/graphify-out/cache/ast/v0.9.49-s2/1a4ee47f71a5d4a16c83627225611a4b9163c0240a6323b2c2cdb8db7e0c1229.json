@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_defender_defender_auto_provisioning_log_analytics_agent_vms_on_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/defender/defender_auto_provisioning_log_analytics_agent_vms_on/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

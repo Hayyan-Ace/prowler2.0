@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_entra_entra_users_cannot_create_microsoft_365_groups_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/entra/entra_users_cannot_create_microsoft_365_groups/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

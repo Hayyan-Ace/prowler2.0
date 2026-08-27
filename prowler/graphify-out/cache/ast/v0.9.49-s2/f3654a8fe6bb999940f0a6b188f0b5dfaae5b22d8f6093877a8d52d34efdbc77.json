@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_ecr_ecr_repositories_scan_images_on_push_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/ecr/ecr_repositories_scan_images_on_push_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

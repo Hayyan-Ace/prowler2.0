@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_avoid_root_usage_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_avoid_root_usage/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

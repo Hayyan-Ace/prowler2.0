@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_policy_allows_privilege_escalation_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_policy_allows_privilege_escalation/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

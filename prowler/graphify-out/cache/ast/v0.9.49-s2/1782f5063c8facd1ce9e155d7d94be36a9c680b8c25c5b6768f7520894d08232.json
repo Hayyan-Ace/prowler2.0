@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_lib_arn_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/lib/arn/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

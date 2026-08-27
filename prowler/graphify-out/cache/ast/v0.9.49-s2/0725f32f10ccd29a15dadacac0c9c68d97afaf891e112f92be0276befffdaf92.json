@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_github_services_githubactions_githubactions_workflow_security_scan_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/github/services/githubactions/githubactions_workflow_security_scan/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

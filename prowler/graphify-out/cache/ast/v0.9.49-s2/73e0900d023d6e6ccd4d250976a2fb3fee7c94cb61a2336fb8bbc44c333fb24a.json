@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_inline_policy_no_wildcard_marketplace_subscribe_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_inline_policy_no_wildcard_marketplace_subscribe/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

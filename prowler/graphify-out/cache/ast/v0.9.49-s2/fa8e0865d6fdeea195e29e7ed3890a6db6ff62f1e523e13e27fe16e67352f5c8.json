@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_monitor_monitor_storage_account_with_activity_logs_is_private_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/monitor/monitor_storage_account_with_activity_logs_is_private/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

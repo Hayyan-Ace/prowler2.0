@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_eks_eks_control_plane_logging_all_types_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/eks/eks_control_plane_logging_all_types_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

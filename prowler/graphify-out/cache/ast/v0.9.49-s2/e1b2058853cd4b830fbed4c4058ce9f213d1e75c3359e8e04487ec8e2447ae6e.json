@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_alibabacloud_services_ram_ram_policy_attached_only_to_group_or_roles_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/alibabacloud/services/ram/ram_policy_attached_only_to_group_or_roles/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

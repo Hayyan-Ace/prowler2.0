@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_customer_unattached_policy_no_administrative_privileges_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_customer_unattached_policy_no_administrative_privileges/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

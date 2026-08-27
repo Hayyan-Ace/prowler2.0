@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_inspector2_inspector2_active_findings_exist_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/inspector2/inspector2_active_findings_exist/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

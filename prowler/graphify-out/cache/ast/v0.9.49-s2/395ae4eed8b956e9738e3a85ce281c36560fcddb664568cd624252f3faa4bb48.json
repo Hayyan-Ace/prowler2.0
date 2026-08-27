@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_documentdb_documentdb_cluster_storage_encrypted_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/documentdb/documentdb_cluster_storage_encrypted/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

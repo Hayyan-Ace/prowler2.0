@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_apigateway_apigateway_restapi_waf_acl_attached_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/apigateway/apigateway_restapi_waf_acl_attached/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

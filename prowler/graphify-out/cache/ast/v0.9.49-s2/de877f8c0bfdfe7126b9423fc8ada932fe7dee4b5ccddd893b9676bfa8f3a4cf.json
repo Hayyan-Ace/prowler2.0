@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_cloudwatch_cloudwatch_changes_to_network_acls_alarm_configured_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cloudwatch/cloudwatch_changes_to_network_acls_alarm_configured/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

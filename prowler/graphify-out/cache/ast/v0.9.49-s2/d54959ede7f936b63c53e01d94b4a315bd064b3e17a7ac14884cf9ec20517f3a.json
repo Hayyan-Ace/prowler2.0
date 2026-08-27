@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_linode_services_networking_networking_firewall_default_outbound_policy_drop_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/linode/services/networking/networking_firewall_default_outbound_policy_drop/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

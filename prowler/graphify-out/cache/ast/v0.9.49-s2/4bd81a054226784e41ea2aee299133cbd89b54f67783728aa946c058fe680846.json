@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_cloudformation_cloudformation_stack_cdktoolkit_bootstrap_version_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cloudformation/cloudformation_stack_cdktoolkit_bootstrap_version/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

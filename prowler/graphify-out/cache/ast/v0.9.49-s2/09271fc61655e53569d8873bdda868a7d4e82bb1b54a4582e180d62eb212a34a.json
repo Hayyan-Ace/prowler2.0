@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_events_events_rule_local_user_authentication_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/events/events_rule_local_user_authentication/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

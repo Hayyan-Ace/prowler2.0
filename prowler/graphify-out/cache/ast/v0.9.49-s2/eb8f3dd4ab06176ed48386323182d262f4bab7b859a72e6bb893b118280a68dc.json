@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_network_network_security_group_ingress_from_internet_to_rdp_port_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/network/network_security_group_ingress_from_internet_to_rdp_port/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

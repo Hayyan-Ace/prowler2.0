@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_sqlserver_sqlserver_recommended_minimal_tls_version_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/sqlserver/sqlserver_recommended_minimal_tls_version/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_bedrock_bedrock_agent_role_not_shared_across_agents_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/bedrock/bedrock_agent_role_not_shared_across_agents/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

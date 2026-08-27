@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_lightsail_lightsail_instance_automated_snapshots_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/lightsail/lightsail_instance_automated_snapshots/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

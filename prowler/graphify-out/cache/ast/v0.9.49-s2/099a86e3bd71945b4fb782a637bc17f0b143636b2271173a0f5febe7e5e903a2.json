@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_m365_services_entra_entra_access_review_privileged_roles_configured_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/m365/services/entra/entra_access_review_privileged_roles_configured/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

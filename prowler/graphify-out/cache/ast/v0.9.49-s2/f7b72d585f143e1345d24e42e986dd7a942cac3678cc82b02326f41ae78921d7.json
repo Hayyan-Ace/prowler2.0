@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_autoscaling_autoscaling_group_using_ec2_launch_template_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/autoscaling/autoscaling_group_using_ec2_launch_template/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

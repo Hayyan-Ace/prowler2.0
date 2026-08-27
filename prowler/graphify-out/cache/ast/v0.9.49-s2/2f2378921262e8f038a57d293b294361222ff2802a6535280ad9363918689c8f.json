@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_defender_defender_assessments_vm_endpoint_protection_installed_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/defender/defender_assessments_vm_endpoint_protection_installed/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

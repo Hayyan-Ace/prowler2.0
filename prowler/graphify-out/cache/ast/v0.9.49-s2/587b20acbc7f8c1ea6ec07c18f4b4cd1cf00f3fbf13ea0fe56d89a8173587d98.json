@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_waf_waf_global_rulegroup_not_empty_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/waf/waf_global_rulegroup_not_empty/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

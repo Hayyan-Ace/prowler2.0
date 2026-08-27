@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_kms_kms_key_rotation_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/kms/kms_key_rotation_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_stackit_services_objectstorage_objectstorage_bucket_retention_policy_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/stackit/services/objectstorage/objectstorage_bucket_retention_policy/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

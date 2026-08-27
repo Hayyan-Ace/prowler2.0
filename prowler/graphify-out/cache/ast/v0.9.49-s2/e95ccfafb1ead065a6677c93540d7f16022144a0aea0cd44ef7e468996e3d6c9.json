@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_rds_rds_instance_protected_by_backup_plan_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/rds/rds_instance_protected_by_backup_plan/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

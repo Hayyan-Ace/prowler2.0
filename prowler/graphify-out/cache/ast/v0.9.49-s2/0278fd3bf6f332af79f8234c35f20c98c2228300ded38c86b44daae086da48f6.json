@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_cloudwatch_cloudwatch_log_metric_filter_unauthorized_api_calls_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cloudwatch/cloudwatch_log_metric_filter_unauthorized_api_calls/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

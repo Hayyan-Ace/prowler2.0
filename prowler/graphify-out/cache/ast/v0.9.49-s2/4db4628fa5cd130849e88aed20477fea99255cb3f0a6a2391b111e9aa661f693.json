@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_eventbridge_eventbridge_global_endpoint_event_replication_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/eventbridge/eventbridge_global_endpoint_event_replication_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

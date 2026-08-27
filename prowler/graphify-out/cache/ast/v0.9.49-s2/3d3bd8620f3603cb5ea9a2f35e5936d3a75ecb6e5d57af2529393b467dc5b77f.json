@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_m365_services_entra_entra_conditional_access_trusted_named_location_exists_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/m365/services/entra/entra_conditional_access_trusted_named_location_exists/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

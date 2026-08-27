@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_m365_services_defender_defender_antispam_connection_filter_policy_empty_ip_allowlist_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/m365/services/defender/defender_antispam_connection_filter_policy_empty_ip_allowlist/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

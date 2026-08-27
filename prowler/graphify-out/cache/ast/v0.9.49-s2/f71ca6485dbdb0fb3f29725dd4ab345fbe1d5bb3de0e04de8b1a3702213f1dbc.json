@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_athena_athena_workgroup_enforce_configuration_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/athena/athena_workgroup_enforce_configuration/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

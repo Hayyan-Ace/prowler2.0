@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_storagegateway_storagegateway_gateway_fault_tolerant_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/storagegateway/storagegateway_gateway_fault_tolerant/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

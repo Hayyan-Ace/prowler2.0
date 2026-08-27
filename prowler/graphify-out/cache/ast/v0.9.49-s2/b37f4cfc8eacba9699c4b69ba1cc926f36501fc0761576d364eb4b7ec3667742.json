@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_rolesanywhere_rolesanywhere_profile_restricts_session_permissions_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/rolesanywhere/rolesanywhere_profile_restricts_session_permissions/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

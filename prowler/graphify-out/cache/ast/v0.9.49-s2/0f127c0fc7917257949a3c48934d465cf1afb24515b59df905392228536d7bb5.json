@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_kubernetes_lib_service_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/kubernetes/lib/service/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

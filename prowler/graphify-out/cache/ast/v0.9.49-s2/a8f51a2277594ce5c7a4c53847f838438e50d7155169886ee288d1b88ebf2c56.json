@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_cloudtrail_cloudtrail_threat_detection_enumeration_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cloudtrail/cloudtrail_threat_detection_enumeration/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

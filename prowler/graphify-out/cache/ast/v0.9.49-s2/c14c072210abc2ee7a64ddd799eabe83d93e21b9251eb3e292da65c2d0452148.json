@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_glue_glue_data_catalogs_metadata_encryption_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/glue/glue_data_catalogs_metadata_encryption_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

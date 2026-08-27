@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_gcp_services_compute_compute_instance_suspended_without_persistent_disks_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/gcp/services/compute/compute_instance_suspended_without_persistent_disks/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

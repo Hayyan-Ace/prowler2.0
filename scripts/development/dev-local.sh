@@ -382,9 +382,16 @@ all_run() {
 
   if ! tmux has-session -t "$TMUX_SESSION" 2>/dev/null; then
     log "Creating tmux session '$TMUX_SESSION' (api / worker / db logs)"
-    tmux new-session -d -s "$TMUX_SESSION" -n services -c "$REPO_ROOT" "${env_args[@]}" "$api_cmd"
-    tmux split-window -t "$TMUX_SESSION:0.0" -v -p 50 -c "$REPO_ROOT" "${env_args[@]}" "$worker_cmd"
-    tmux split-window -t "$TMUX_SESSION:0.1" -h -p 50 -c "$REPO_ROOT" "${env_args[@]}" "$pg_cmd"
+    # Fixed initial geometry + absolute -l splits (not -p percentages): tmux
+    # can't resolve a percentage-based pane size on a session with zero
+    # attached clients ("size missing" error - tmux/tmux#3060), which is what
+    # 'all' always creates (detached, for headless/agent use). tmux
+    # auto-resizes every pane to the real terminal once a client attaches
+    # (dev-attach), so a fixed initial size here is harmless.
+    local init_w=220 init_h=50
+    tmux new-session -d -s "$TMUX_SESSION" -n services -x "$init_w" -y "$init_h" -c "$REPO_ROOT" "${env_args[@]}" "$api_cmd"
+    tmux split-window -t "$TMUX_SESSION:0.0" -v -l $((init_h / 2)) -c "$REPO_ROOT" "${env_args[@]}" "$worker_cmd"
+    tmux split-window -t "$TMUX_SESSION:0.1" -h -l $((init_w / 2)) -c "$REPO_ROOT" "${env_args[@]}" "$pg_cmd"
     tmux select-pane -t "$TMUX_SESSION:0.0"
     tmux set-option -t "$TMUX_SESSION" -g mouse on >/dev/null
     tmux set-option -t "$TMUX_SESSION" -g bell-action none >/dev/null

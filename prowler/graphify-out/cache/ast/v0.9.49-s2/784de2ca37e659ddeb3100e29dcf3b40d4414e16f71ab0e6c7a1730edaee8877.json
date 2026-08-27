@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_s3_s3_multi_region_access_point_public_access_block_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/s3/s3_multi_region_access_point_public_access_block/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

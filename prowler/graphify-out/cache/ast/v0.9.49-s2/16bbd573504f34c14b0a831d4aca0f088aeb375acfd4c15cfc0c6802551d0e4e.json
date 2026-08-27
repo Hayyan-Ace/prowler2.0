@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_awslambda_awslambda_layer_no_secrets_in_content_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/awslambda/awslambda_layer_no_secrets_in_content/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

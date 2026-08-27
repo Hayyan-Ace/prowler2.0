@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_glue_glue_catalog_connection_no_secrets_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/glue/glue_catalog_connection_no_secrets/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_blockstorage_blockstorage_block_volume_encrypted_with_cmk_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/blockstorage/blockstorage_block_volume_encrypted_with_cmk/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

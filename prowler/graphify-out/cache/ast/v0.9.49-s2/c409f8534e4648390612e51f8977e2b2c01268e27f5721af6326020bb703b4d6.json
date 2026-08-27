@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_defender_defender_ensure_defender_for_storage_is_on_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/defender/defender_ensure_defender_for_storage_is_on/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

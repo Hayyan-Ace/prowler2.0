@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_identity_identity_tenancy_admin_permissions_limited_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/identity/identity_tenancy_admin_permissions_limited/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

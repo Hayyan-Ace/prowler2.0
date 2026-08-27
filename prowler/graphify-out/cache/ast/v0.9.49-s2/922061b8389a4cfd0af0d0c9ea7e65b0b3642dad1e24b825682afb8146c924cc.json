@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_gcp_services_compute_compute_instance_shielded_vm_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/gcp/services/compute/compute_instance_shielded_vm_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

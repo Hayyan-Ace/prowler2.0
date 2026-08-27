@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_networkfirewall_networkfirewall_policy_rule_group_associated_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/networkfirewall/networkfirewall_policy_rule_group_associated/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

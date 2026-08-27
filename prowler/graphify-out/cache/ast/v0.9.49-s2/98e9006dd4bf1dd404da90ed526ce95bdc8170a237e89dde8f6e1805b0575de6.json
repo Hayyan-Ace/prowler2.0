@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_gcp_services_compute_compute_firewall_rdp_access_from_the_internet_allowed_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/gcp/services/compute/compute_firewall_rdp_access_from_the_internet_allowed/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

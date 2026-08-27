@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_stackit_services_iaas_iaas_security_group_all_traffic_unrestricted_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/stackit/services/iaas/iaas_security_group_all_traffic_unrestricted/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

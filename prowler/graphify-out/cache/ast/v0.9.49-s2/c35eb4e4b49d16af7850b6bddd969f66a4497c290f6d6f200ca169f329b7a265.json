@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_azure_services_app_app_ensure_java_version_is_latest_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/app/app_ensure_java_version_is_latest/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

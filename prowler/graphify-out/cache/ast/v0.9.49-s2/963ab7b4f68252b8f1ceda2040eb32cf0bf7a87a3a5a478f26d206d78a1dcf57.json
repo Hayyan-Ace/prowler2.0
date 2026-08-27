@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_acm_acm_certificates_transparency_logs_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/acm/acm_certificates_transparency_logs_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

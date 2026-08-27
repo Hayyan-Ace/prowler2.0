@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_github_services_organization_organization_repository_creation_limited_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/github/services/organization/organization_repository_creation_limited/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

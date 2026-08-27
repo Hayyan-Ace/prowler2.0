@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_bedrock_bedrock_api_key_no_long_term_credentials_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/bedrock/bedrock_api_key_no_long_term_credentials/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

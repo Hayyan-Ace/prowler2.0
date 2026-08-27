@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_providers_aws_services_elasticbeanstalk_elasticbeanstalk_environment_managed_updates_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/elasticbeanstalk/elasticbeanstalk_environment_managed_updates_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}
