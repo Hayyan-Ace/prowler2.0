@@ -21,7 +21,7 @@ class LLMOutputOptions(ProviderOutputOptions):
 
         # If --output-filename is not specified, build a default name.
         if not getattr(arguments, "output_filename", None):
-            self.output_filename = f"prowler-output-llm-{output_file_timestamp}"
+            self.output_filename = f"prooflane-output-llm-{output_file_timestamp}"
         # If --output-filename was explicitly given, respect that
         else:
             self.output_filename = arguments.output_filename

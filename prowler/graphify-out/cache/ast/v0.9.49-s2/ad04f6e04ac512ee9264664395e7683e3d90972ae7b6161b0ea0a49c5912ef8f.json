@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_cloudtrail_cloudtrail_multi_region_enabled_logging_management_events_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cloudtrail/cloudtrail_multi_region_enabled_logging_management_events/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

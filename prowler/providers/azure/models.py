@@ -47,9 +47,9 @@ class AzureOutputOptions(ProviderOutputOptions):
                 != "Unknown tenant domain (missing AAD permissions)"
             ):
                 self.output_filename = (
-                    f"prowler-output-{identity.tenant_domain}-{output_file_timestamp}"
+                    f"prooflane-output-{identity.tenant_domain}-{output_file_timestamp}"
                 )
             else:
-                self.output_filename = f"prowler-output-{'-'.join(identity.tenant_ids)}-{output_file_timestamp}"
+                self.output_filename = f"prooflane-output-{'-'.join(identity.tenant_ids)}-{output_file_timestamp}"
         else:
             self.output_filename = arguments.output_filename

@@ -4460,7 +4460,7 @@ class TestScanViewSet:
         pdf_key = os.path.join(
             os.path.dirname(zip_key),
             "threatscore",
-            "prowler-output-123_threatscore_report.pdf",
+            "prooflane-output-123_threatscore_report.pdf",
         )
 
         presigned_url = (
@@ -4488,7 +4488,7 @@ class TestScanViewSet:
                 "Bucket": bucket,
                 "Key": pdf_key,
                 "ResponseContentDisposition": (
-                    'attachment; filename="prowler-output-123_threatscore_report.pdf"'
+                    'attachment; filename="prooflane-output-123_threatscore_report.pdf"'
                 ),
                 "ResponseContentType": "application/pdf",
             },
@@ -4760,9 +4760,11 @@ class TestScanViewSet:
             comp_dir = Path(tmp) / "reports" / "compliance"
             comp_dir.mkdir(parents=True, exist_ok=True)
 
-            old_file = comp_dir / "prowler-output-aws-20240101000000_cis_1.4_aws.csv"
+            old_file = comp_dir / "prooflane-output-aws-20240101000000_cis_1.4_aws.csv"
             old_file.write_bytes(b"old")
-            latest_file = comp_dir / "prowler-output-aws-20240202000000_cis_1.4_aws.csv"
+            latest_file = (
+                comp_dir / "prooflane-output-aws-20240202000000_cis_1.4_aws.csv"
+            )
             latest_file.write_bytes(b"latest")
             # Make `latest_file` newer regardless of creation order.
             os.utime(old_file, (1_700_000_000, 1_700_000_000))
@@ -4876,7 +4878,7 @@ class TestScanViewSet:
             base = tmp_path / "reports"
             cis_dir = base / "cis"
             cis_dir.mkdir(parents=True, exist_ok=True)
-            fname = cis_dir / "prowler-output-aws-20260101000000_cis_report.pdf"
+            fname = cis_dir / "prooflane-output-aws-20260101000000_cis_report.pdf"
             fname.write_bytes(b"%PDF-1.4 fake pdf")
 
             scan.output_location = str(base / "scan.zip")

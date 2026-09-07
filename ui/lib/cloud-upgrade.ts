@@ -13,7 +13,7 @@ interface CloudUpgradeContent {
 
 export const CLOUD_UPGRADE_SECONDARY_CTA = "View Plans & Pricing";
 export const CLOUD_UPGRADE_FOOTER_NOTE =
-  "Prowler Cloud opens in a new tab. Your Prowler Local Server remains unchanged.";
+  "Prooflane Cloud opens in a new tab. Your Prooflane Local Server remains unchanged.";
 
 const CLOUD_SIGN_UP_URL = "https://cloud.prowler.com/sign-up";
 const PRICING_URL = "https://prowler.com/pricing";
@@ -46,7 +46,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Set scan times in your preferred timezone",
       "Manage schedules alongside scan history",
     ],
-    primaryCta: "Schedule Scans in Prowler Cloud",
+    primaryCta: "Schedule Scans in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.ALERTS]: {
     title: "Turn Findings into Alerts",
@@ -57,7 +57,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Notify the right people after every scan",
       "Manage alert rules from one place",
     ],
-    primaryCta: "Create Alerts in Prowler Cloud",
+    primaryCta: "Create Alerts in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.AWS_ORGANIZATIONS]: {
     title: "Add Your Entire AWS Organization",
@@ -68,7 +68,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Choose exactly which accounts to onboard",
       "Apply schedules across the selected accounts",
     ],
-    primaryCta: "Set Up AWS Organizations in Prowler Cloud",
+    primaryCta: "Set Up AWS Organizations in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.AZURE_ORGANIZATIONS]: {
     title: "Add Your Entire Azure Management Group",
@@ -79,7 +79,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Choose exactly which subscriptions to onboard",
       "Apply schedules across the selected subscriptions",
     ],
-    primaryCta: "Set Up Azure Management Groups in Prowler Cloud",
+    primaryCta: "Set Up Azure Management Groups in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.GCP_ORGANIZATIONS]: {
     title: "Add Your Entire GCP Organization",
@@ -90,18 +90,18 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Choose exactly which projects to onboard",
       "Apply schedules across the selected projects",
     ],
-    primaryCta: "Set Up GCP Organizations in Prowler Cloud",
+    primaryCta: "Set Up GCP Organizations in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.CLI_IMPORT]: {
     title: "Bring CLI Findings into One Cloud View",
     description:
-      "Send Prowler CLI scan results to Prowler Cloud for centralized analysis and collaboration.",
+      "Send Prowler CLI scan results to Prooflane Cloud for centralized analysis and collaboration.",
     benefits: [
       "Push results directly with --push-to-cloud",
       "Track CLI and managed scans in one place",
       "Automate findings ingestion from CI/CD pipelines",
     ],
-    primaryCta: "Import CLI Findings in Prowler Cloud",
+    primaryCta: "Import CLI Findings in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.CROSS_PROVIDER_COMPLIANCE]: {
     title: "See Compliance Across Every Provider",
@@ -113,7 +113,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Find coverage gaps without switching scans",
       "Generate a consolidated compliance report",
     ],
-    primaryCta: "Consolidate Compliance in Prowler Cloud",
+    primaryCta: "Consolidate Compliance in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.FINDING_TRIAGE]: {
     title: "Coordinate Finding Remediation",
@@ -124,7 +124,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Track review and remediation status",
       "Keep triage history with future scans",
     ],
-    primaryCta: "Triage Findings in Prowler Cloud",
+    primaryCta: "Triage Findings in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.JIRA_DISPATCH]: {
     title: "Send Findings to Jira at Scale",
@@ -135,7 +135,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Choose between grouped and individual Jira issues",
       "Track dispatch progress and retry failed findings",
     ],
-    primaryCta: "Send Findings to Jira in Prowler Cloud",
+    primaryCta: "Send Findings to Jira in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.LIGHTHOUSE_AI]: {
     title: "Use The Agent Cloud Defender",
@@ -144,21 +144,21 @@ export const CLOUD_UPGRADE_CONTENT = {
     benefits: [
       "Start without provisioning or managing OpenAI API keys",
       "Automate security workflows through the hosted remote MCP server",
-      "Keep Lighthouse actions grounded in your Prowler Cloud data",
+      "Keep Lighthouse actions grounded in your Prooflane Cloud data",
     ],
-    primaryCta: "Open Lighthouse AI in Prowler Cloud",
+    primaryCta: "Open Lighthouse AI in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.GENERAL]: {
-    title: "Scale Prowler Without Operating It",
+    title: "Scale Prooflane Without Operating It",
     description:
-      "Add managed automation and collaboration while Prowler operates the platform.",
+      "Add managed automation and collaboration while Prooflane operates the platform.",
     benefits: [
       "Onboard AWS Organizations and automate scans and alerts",
       "Triage findings and consolidate compliance across providers",
       "Investigate and remediate with Lighthouse AI and Agentic View",
       "Use managed infrastructure, support, and backups",
     ],
-    primaryCta: "Start a Prowler Cloud Trial",
+    primaryCta: "Start a Prooflane Cloud Trial",
   },
   [CLOUD_UPGRADE_FEATURE.SCAN_CONFIGURATION]: {
     title: "Configure Every Scan Once",
@@ -169,7 +169,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       "Apply consistent configurations to providers",
       "Manage scan behavior from one place",
     ],
-    primaryCta: "Configure Scans in Prowler Cloud",
+    primaryCta: "Configure Scans in Prooflane Cloud",
   },
   [CLOUD_UPGRADE_FEATURE.SAML_DOMAINS]: {
     title: "Use One SAML Configuration Across Domains",
@@ -180,7 +180,7 @@ export const CLOUD_UPGRADE_CONTENT = {
       `Authorize up to ${MAX_SAML_ADDITIONAL_EMAIL_DOMAINS} additional email domains`,
       "Manage every domain from the same SAML configuration",
     ],
-    primaryCta: "Manage SAML Domains in Prowler Cloud",
+    primaryCta: "Manage SAML Domains in Prooflane Cloud",
   },
 } as const satisfies Record<CloudUpgradeFeature, CloudUpgradeContent>;
 

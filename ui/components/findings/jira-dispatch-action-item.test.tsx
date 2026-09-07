@@ -68,13 +68,13 @@ describe("JiraDispatchActionItem", () => {
     await user.click(screen.getByRole("button", { name: "Actions" }));
     const jiraAction = screen.getByRole("menuitem", { name: "Send to Jira" });
     expect(
-      within(jiraAction).queryByText("Available only in Prowler Cloud"),
+      within(jiraAction).queryByText("Available only in Prooflane Cloud"),
     ).not.toBeInTheDocument();
     await user.hover(jiraAction);
 
     // Then
     expect(await screen.findByRole("tooltip")).toHaveTextContent(
-      "Available only in Prowler Cloud",
+      "Available only in Prooflane Cloud",
     );
 
     // When

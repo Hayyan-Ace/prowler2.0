@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_opensearch_opensearch_service_domains_https_communications_enforced_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/opensearch/opensearch_service_domains_https_communications_enforced/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -47,11 +47,11 @@ class M365OutputOptions(ProviderOutputOptions):
                 != "Unknown tenant domain (missing AAD permissions)"
             ):
                 self.output_filename = (
-                    f"prowler-output-{identity.tenant_domain}-{output_file_timestamp}"
+                    f"prooflane-output-{identity.tenant_domain}-{output_file_timestamp}"
                 )
             else:
                 self.output_filename = (
-                    f"prowler-output-{identity.tenant_id}-{output_file_timestamp}"
+                    f"prooflane-output-{identity.tenant_id}-{output_file_timestamp}"
                 )
         else:
             self.output_filename = arguments.output_filename

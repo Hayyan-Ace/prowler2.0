@@ -28,16 +28,16 @@ describe("cloud upgrade content", () => {
       "Coordinate Finding Remediation",
       "Send Findings to Jira at Scale",
       "Use The Agent Cloud Defender",
-      "Scale Prowler Without Operating It",
+      "Scale Prooflane Without Operating It",
       "Configure Every Scan Once",
       "Use One SAML Configuration Across Domains",
     ]);
   });
 
-  it("should explain that Prowler Local Server remains unchanged", () => {
+  it("should explain that Prooflane Local Server remains unchanged", () => {
     // Given / When / Then
     expect(CLOUD_UPGRADE_FOOTER_NOTE).toBe(
-      "Prowler Cloud opens in a new tab. Your Prowler Local Server remains unchanged.",
+      "Prooflane Cloud opens in a new tab. Your Prooflane Local Server remains unchanged.",
     );
   });
 });

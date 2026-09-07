@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 playwright/.auth
+
+graphify-out/
+**/graphify-out/

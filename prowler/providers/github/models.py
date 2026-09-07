@@ -37,11 +37,11 @@ class GithubOutputOptions(ProviderOutputOptions):
         ):
             if isinstance(identity, GithubIdentityInfo):
                 self.output_filename = (
-                    f"prowler-output-{identity.account_name}-{output_file_timestamp}"
+                    f"prooflane-output-{identity.account_name}-{output_file_timestamp}"
                 )
             elif isinstance(identity, GithubAppIdentityInfo):
                 self.output_filename = (
-                    f"prowler-output-{identity.app_id}-{output_file_timestamp}"
+                    f"prooflane-output-{identity.app_id}-{output_file_timestamp}"
                 )
         else:
             self.output_filename = arguments.output_filename

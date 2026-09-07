@@ -61,7 +61,7 @@ describe("CloudUpgradeModal", () => {
     ).toBeVisible();
     expect(screen.getByText("Available in Prowler Cloud")).toBeVisible();
     expect(
-      screen.getByRole("link", { name: "Create Alerts in Prowler Cloud" }),
+      screen.getByRole("link", { name: "Create Alerts in Prooflane Cloud" }),
     ).toHaveAttribute(
       "href",
       "https://cloud.prowler.com/sign-up?utm_source=prowler-local-server&utm_content=alerts",
@@ -89,7 +89,7 @@ describe("CloudUpgradeModal", () => {
       name: "Add Your Entire AWS Organization",
     });
     const primaryCta = screen.getByRole("link", {
-      name: "Set Up AWS Organizations in Prowler Cloud",
+      name: "Set Up AWS Organizations in Prooflane Cloud",
     });
     const secondaryCta = screen.getByRole("link", {
       name: "View Plans & Pricing",
@@ -134,7 +134,7 @@ describe("CloudUpgradeModal", () => {
     ).toBeVisible();
     expect(
       screen.getByRole("link", {
-        name: "Send Findings to Jira in Prowler Cloud",
+        name: "Send Findings to Jira in Prooflane Cloud",
       }),
     ).toHaveAttribute(
       "href",

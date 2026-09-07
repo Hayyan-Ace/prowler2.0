@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_azure_services_app_app_minimum_tls_version_12_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/app/app_minimum_tls_version_12/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

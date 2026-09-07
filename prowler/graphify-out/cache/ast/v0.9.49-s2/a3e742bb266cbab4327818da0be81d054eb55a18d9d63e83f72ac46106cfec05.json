@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_backup_backup_vaults_encrypted_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/backup/backup_vaults_encrypted/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

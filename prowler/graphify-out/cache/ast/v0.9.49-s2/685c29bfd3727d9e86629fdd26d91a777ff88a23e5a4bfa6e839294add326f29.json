@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_gcp_services_iam_iam_workload_identity_pool_provider_attribute_condition_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/gcp/services/iam/iam_workload_identity_pool_provider_attribute_condition/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_organizations_organizations_scp_check_deny_regions_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/organizations/organizations_scp_check_deny_regions/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

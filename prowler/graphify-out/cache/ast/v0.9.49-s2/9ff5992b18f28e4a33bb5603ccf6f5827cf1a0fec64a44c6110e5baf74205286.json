@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_gcp_services_cloudfunction_cloudfunction_function_inside_vpc_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/gcp/services/cloudfunction/cloudfunction_function_inside_vpc/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

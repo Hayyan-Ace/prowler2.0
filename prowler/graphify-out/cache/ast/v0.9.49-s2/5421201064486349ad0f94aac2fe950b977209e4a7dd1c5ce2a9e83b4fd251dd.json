@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_sagemaker_sagemaker_models_vpc_settings_configured_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/sagemaker/sagemaker_models_vpc_settings_configured/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

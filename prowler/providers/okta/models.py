@@ -48,7 +48,7 @@ class OktaOutputOptions(ProviderOutputOptions):
             or arguments.output_filename is None
         ):
             self.output_filename = (
-                f"prowler-output-{identity.org_domain}-{output_file_timestamp}"
+                f"prooflane-output-{identity.org_domain}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

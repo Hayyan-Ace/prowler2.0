@@ -90,7 +90,7 @@ class OCIOutputOptions(ProviderOutputOptions):
                 else identity.tenancy_id
             )
             self.output_filename = (
-                f"prowler-output-{tenancy_identifier}-{output_file_timestamp}"
+                f"prooflane-output-{tenancy_identifier}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

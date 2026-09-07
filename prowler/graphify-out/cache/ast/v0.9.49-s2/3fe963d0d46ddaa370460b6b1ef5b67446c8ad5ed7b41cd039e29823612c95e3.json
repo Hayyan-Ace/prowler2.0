@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_user_access_not_stale_to_bedrock_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_user_access_not_stale_to_bedrock/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -411,7 +411,7 @@ class TestComplianceOutput:
 
         # Test with problematic file path that contains dots in framework name
         # This simulates the real scenario from Prowler App S3 integration
-        problematic_file_path = "output/compliance/prowler-output-123456789012-20250101120000_cis_5.0_aws.csv"
+        problematic_file_path = "output/compliance/prooflane-output-123456789012-20250101120000_cis_5.0_aws.csv"
 
         # Create GenericCompliance object with file_path (no explicit file_extension)
         compliance_output = GenericCompliance(

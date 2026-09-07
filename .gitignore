@@ -175,3 +175,7 @@ docker-compose.override.yml
 docker-compose-dev.override.yml
 # Local Pi runtime state
 .atl/
+
+graphify-out/
+prowler/graphify-out/
+**/graphify-out/

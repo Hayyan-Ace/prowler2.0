@@ -32,7 +32,7 @@ class LinodeOutputOptions(ProviderOutputOptions):
         ):
             account_fragment = identity.account_id or identity.username or "linode"
             self.output_filename = (
-                f"prowler-output-{account_fragment}-{output_file_timestamp}"
+                f"prooflane-output-{account_fragment}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

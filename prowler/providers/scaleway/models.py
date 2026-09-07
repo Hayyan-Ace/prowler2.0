@@ -49,7 +49,7 @@ class ScalewayOutputOptions(ProviderOutputOptions):
         ):
             account_fragment = identity.organization_id or "scaleway"
             self.output_filename = (
-                f"prowler-output-{account_fragment}-{output_file_timestamp}"
+                f"prooflane-output-{account_fragment}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

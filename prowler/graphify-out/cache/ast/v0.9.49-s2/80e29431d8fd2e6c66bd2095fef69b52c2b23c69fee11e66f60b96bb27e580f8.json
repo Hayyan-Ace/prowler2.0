@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_elasticache_elasticache_redis_cluster_rest_encryption_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/elasticache/elasticache_redis_cluster_rest_encryption_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

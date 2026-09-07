@@ -17,15 +17,9 @@ describe("ProwlerBrand", () => {
     render(<ProwlerBrand />);
 
     // Then
-    const logo = screen.getByRole("img", { name: "Prowler Local Server" });
-    const sources = Array.from(logo.querySelectorAll("img"), (image) =>
-      image.getAttribute("src"),
-    );
-
-    expect(sources).toEqual([
-      "/logos/prowler-local-server-light.svg",
-      "/logos/prowler-local-server-dark.svg",
-    ]);
+    const logo = screen.getByRole("img", { name: "Prooflane Local Server" });
+    const img = logo.querySelector("img") as HTMLImageElement;
+    expect(img.src).toContain("/logos/prooflane-logo.png");
   });
 
   it("should render the Prowler Cloud lockups in Cloud", () => {
@@ -36,14 +30,8 @@ describe("ProwlerBrand", () => {
     render(<ProwlerBrand />);
 
     // Then
-    const logo = screen.getByRole("img", { name: "Prowler Cloud" });
-    const sources = Array.from(logo.querySelectorAll("img"), (image) =>
-      image.getAttribute("src"),
-    );
-
-    expect(sources).toEqual([
-      "/logos/prowler-cloud-light.svg",
-      "/logos/prowler-cloud-dark.svg",
-    ]);
+    const logo = screen.getByRole("img", { name: "Prooflane Cloud" });
+    const img = logo.querySelector("img") as HTMLImageElement;
+    expect(img.src).toContain("/logos/prooflane-logo.png");
   });
 });

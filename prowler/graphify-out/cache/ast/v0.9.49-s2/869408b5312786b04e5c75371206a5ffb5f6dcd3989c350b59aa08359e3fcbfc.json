@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_kinesis_kinesis_stream_encrypted_at_rest_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/kinesis/kinesis_stream_encrypted_at_rest/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_openstack_services_networking_networking_security_group_allows_rdp_from_internet_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/openstack/services/networking/networking_security_group_allows_rdp_from_internet/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

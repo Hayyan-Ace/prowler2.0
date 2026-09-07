@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_azure_services_defender_defender_container_images_resolved_vulnerabilities_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/defender/defender_container_images_resolved_vulnerabilities/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_ec2_ec2_securitygroup_allow_ingress_from_internet_to_high_risk_tcp_ports_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/ec2/ec2_securitygroup_allow_ingress_from_internet_to_high_risk_tcp_ports/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

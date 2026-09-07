@@ -295,9 +295,9 @@ def _build_output_path(
 
     Example:
         >>> _build_output_path("/tmp", "aws", "tenant-1234", "scan-5678")
-        '/tmp/tenant-1234/scan-5678/prowler-output-aws-20230215123456'
+        '/tmp/tenant-1234/scan-5678/prooflane-output-aws-20230215123456'
         >>> _build_output_path("/tmp", "aws", "tenant-1234", "scan-5678", "threatscore")
-        '/tmp/tenant-1234/scan-5678/threatscore/prowler-output-aws-20230215123456'
+        '/tmp/tenant-1234/scan-5678/threatscore/prooflane-output-aws-20230215123456'
     """
     # Sanitize the prowler provider name to ensure it is a valid directory name
     prowler_provider_sanitized = re.sub(r"[^\w\-]", "-", prowler_provider)
@@ -311,12 +311,12 @@ def _build_output_path(
 
     if subdirectory:
         path = (
-            f"{output_directory}/{tenant_id}/{scan_id}/{subdirectory}/prowler-output-"
+            f"{output_directory}/{tenant_id}/{scan_id}/{subdirectory}/prooflane-output-"
             f"{prowler_provider_sanitized}-{timestamp}"
         )
     else:
         path = (
-            f"{output_directory}/{tenant_id}/{scan_id}/prowler-output-"
+            f"{output_directory}/{tenant_id}/{scan_id}/prooflane-output-"
             f"{prowler_provider_sanitized}-{timestamp}"
         )
 
@@ -354,11 +354,11 @@ def _generate_compliance_output_directory(
 
     Example:
         >>> _generate_compliance_output_directory("/tmp", "aws", "tenant-1234", "scan-5678", "threatscore")
-        '/tmp/tenant-1234/scan-5678/threatscore/prowler-output-aws-20230215123456'
+        '/tmp/tenant-1234/scan-5678/threatscore/prooflane-output-aws-20230215123456'
         >>> _generate_compliance_output_directory("/tmp", "aws", "tenant-1234", "scan-5678", "ens")
-        '/tmp/tenant-1234/scan-5678/ens/prowler-output-aws-20230215123456'
+        '/tmp/tenant-1234/scan-5678/ens/prooflane-output-aws-20230215123456'
         >>> _generate_compliance_output_directory("/tmp", "aws", "tenant-1234", "scan-5678", "nis2")
-        '/tmp/tenant-1234/scan-5678/nis2/prowler-output-aws-20230215123456'
+        '/tmp/tenant-1234/scan-5678/nis2/prooflane-output-aws-20230215123456'
     """
     return _build_output_path(
         output_directory,
@@ -394,8 +394,8 @@ def _generate_output_directory(
 
     Example:
         >>> _generate_output_directory("/tmp", "aws", "tenant-1234", "scan-5678")
-        ('/tmp/tenant-1234/scan-5678/prowler-output-aws-20230215123456',
-         '/tmp/tenant-1234/scan-5678/compliance/prowler-output-aws-20230215123456')
+        ('/tmp/tenant-1234/scan-5678/prooflane-output-aws-20230215123456',
+         '/tmp/tenant-1234/scan-5678/compliance/prooflane-output-aws-20230215123456')
     """
     standard_path = _build_output_path(
         output_directory, prowler_provider, tenant_id, scan_id

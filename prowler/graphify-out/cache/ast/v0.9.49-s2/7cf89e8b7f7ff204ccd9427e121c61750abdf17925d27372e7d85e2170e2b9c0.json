@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_dynamodb_dynamodb_table_cross_account_access_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/dynamodb/dynamodb_table_cross_account_access/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

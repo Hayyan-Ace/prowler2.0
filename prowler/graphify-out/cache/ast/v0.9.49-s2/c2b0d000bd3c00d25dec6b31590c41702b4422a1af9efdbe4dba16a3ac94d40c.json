@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_ecr_ecr_repositories_scan_vulnerabilities_in_latest_image_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/ecr/ecr_repositories_scan_vulnerabilities_in_latest_image/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

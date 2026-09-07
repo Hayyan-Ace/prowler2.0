@@ -65,7 +65,7 @@ class VercelOutputOptions(ProviderOutputOptions):
                 identity.team.slug if identity.team else identity.username or "vercel"
             )
             self.output_filename = (
-                f"prowler-output-{account_fragment}-{output_file_timestamp}"
+                f"prooflane-output-{account_fragment}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

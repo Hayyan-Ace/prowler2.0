@@ -4,14 +4,14 @@ import { describe, expect, it } from "vitest";
 import { AuthLayout } from "./auth-layout";
 
 describe("AuthLayout", () => {
-  it("renders the Prowler brand directly above the form card", () => {
+  it("renders the Prooflane brand directly above the form card", () => {
     render(
       <AuthLayout title="Sign in">
         <p>form content</p>
       </AuthLayout>,
     );
 
-    const brand = screen.getByRole("img", { name: /prowler/i });
+    const brand = screen.getByRole("img", { name: /prooflane/i });
     const title = screen.getByText("Sign in");
 
     expect(

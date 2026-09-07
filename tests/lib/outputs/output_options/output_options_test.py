@@ -42,7 +42,7 @@ class Test_Output_Options:
         assert output_options.send_sh_only_fails
         assert (
             output_options.output_filename
-            == f"prowler-output-{identity.account}-{output_file_timestamp}"
+            == f"prooflane-output-{identity.account}-{output_file_timestamp}"
         )
         assert output_options.bulk_checks_metadata == {}
 
@@ -113,7 +113,7 @@ class Test_Output_Options:
         assert output_options.verbose
         assert (
             output_options.output_filename
-            == f"prowler-output-{identity.tenant_domain}-{output_file_timestamp}"
+            == f"prooflane-output-{identity.tenant_domain}-{output_file_timestamp}"
         )
 
         rmdir(f"{arguments.output_directory}/compliance")
@@ -148,7 +148,7 @@ class Test_Output_Options:
         assert output_optionss.output_directory == arguments.output_directory
         assert output_optionss.bulk_checks_metadata == {}
         assert output_optionss.verbose
-        assert f"prowler-output-{identity.profile}" in output_optionss.output_filename
+        assert f"prooflane-output-{identity.profile}" in output_optionss.output_filename
 
         rmdir(f"{arguments.output_directory}/compliance")
         rmdir(arguments.output_directory)

@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_wellarchitected_wellarchitected_workload_no_high_or_medium_risks_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/wellarchitected/wellarchitected_workload_no_high_or_medium_risks/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_bedrock_bedrock_vpc_endpoints_configured_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/bedrock/bedrock_vpc_endpoints_configured/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

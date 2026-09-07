@@ -2355,7 +2355,7 @@ class TestBaseContractDefaults:
         assert isinstance(output_options, ProviderOutputOptions)
         assert (
             output_options.output_filename
-            == f"prowler-output-{provider.type}-{output_file_timestamp}"
+            == f"prooflane-output-{provider.type}-{output_file_timestamp}"
         )
 
     def test_default_output_options_honors_explicit_filename(self):

@@ -282,7 +282,7 @@ class AlibabaCloudOutputOptions(ProviderOutputOptions):
             from prowler.config.config import output_file_timestamp
 
             self.output_filename = (
-                f"prowler-output-{identity.account_id}-{output_file_timestamp}"
+                f"prooflane-output-{identity.account_id}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

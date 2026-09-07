@@ -89,6 +89,6 @@ def default_output_options(provider, arguments, bulk_checks_metadata):
     from the provider type."""
     output_options = ProviderOutputOptions(arguments, bulk_checks_metadata)
     output_options.output_filename = getattr(arguments, "output_filename", None) or (
-        f"prowler-output-{provider.type}-{output_file_timestamp}"
+        f"prooflane-output-{provider.type}-{output_file_timestamp}"
     )
     return output_options

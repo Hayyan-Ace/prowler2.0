@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_securityhub_securityhub_delegated_admin_enabled_all_regions_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/securityhub/securityhub_delegated_admin_enabled_all_regions/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

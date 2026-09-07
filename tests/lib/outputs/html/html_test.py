@@ -5,7 +5,7 @@ from io import StringIO
 import pytest
 from mock import MagicMock, patch
 
-from prowler.config.config import prowler_version, timestamp
+from prowler.config.config import prowler_version, square_logo_img, timestamp
 from prowler.lib.cli.redact import redact_argv
 from prowler.lib.logger import logger
 from prowler.lib.outputs.html.html import HTML
@@ -35,8 +35,8 @@ html_stats = {
     "findings_count": 30,
 }
 pass_html_finding = """
-                        <tr class="p-3 mb-2 bg-success-custom">
-                            <td>PASS</td>
+                        <tr class="row-pass">
+                            <td><span class="pill pill-pass">PASS</span></td>
                             <td>high</td>
                             <td>service</td>
                             <td>eu-west-1</td>
@@ -53,8 +53,8 @@ pass_html_finding = """
                         </tr>
                         """
 fail_html_finding = """
-                        <tr class="table-danger">
-                            <td>FAIL</td>
+                        <tr class="row-fail">
+                            <td><span class="pill pill-fail">FAIL</span></td>
                             <td>high</td>
                             <td>service</td>
                             <td>eu-west-1</td>
@@ -75,8 +75,8 @@ fail_html_finding = """
                         </tr>
                         """
 muted_html_finding = """
-                        <tr class="table-warning">
-                            <td>MUTED (PASS)</td>
+                        <tr class="row-muted">
+                            <td><span class="pill pill-muted">MUTED (PASS)</span></td>
                             <td>high</td>
                             <td>service</td>
                             <td>eu-west-1</td>
@@ -93,8 +93,8 @@ muted_html_finding = """
                         </tr>
                         """
 manual_html_finding = """
-                        <tr class="table-info">
-                            <td>MANUAL</td>
+                        <tr class="row-manual">
+                            <td><span class="pill pill-manual">MANUAL</span></td>
                             <td>high</td>
                             <td>service</td>
                             <td>eu-west-1</td>
@@ -429,12 +429,213 @@ def get_aws_html_header(args: list) -> str:
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <!-- Required meta tags -->
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Source+Serif+4:wght@400;500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
     <style>
-        .read-more {{color: #00f;}}
+        :root {{
+            --page: #F7F8FA;
+            --paper: #FFFFFF;
+            --ink: #0B1220;
+            --ink-soft: #384158;
+            --line: #DCE0E8;
+            --line-soft: #EAEDF2;
+            --accent: #3B5B92;
+            --accent-soft: #E7ECF5;
+            --pass: #4C7A5E;
+            --pass-soft: #E9F1EC;
+            --fail: #B4483B;
+            --fail-soft: #F7E9E7;
+            --manual: #8A6D3B;
+            --manual-soft: #F3ECDE;
+            --shadow: 0 1px 2px rgba(11,18,32,0.04), 0 8px 24px rgba(11,18,32,0.05);
+        }}
 
-        .bg-success-custom {{background-color: #98dea7 !important;}}
+        @media (prefers-color-scheme: dark) {{
+            :root {{
+                --page: #0D1220;
+                --paper: #131826;
+                --ink: #E9ECF4;
+                --ink-soft: #AEB6C9;
+                --line: #232A3D;
+                --line-soft: #1B2233;
+                --accent: #7C9CD6;
+                --accent-soft: #1B2740;
+                --pass: #8FBBA0;
+                --pass-soft: #16261E;
+                --fail: #E08B7D;
+                --fail-soft: #2C1A19;
+                --manual: #D0AF71;
+                --manual-soft: #2B2415;
+                --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+            }}
+        }}
 
-        .bg-danger {{background-color: #f28484 !important;}}
+        * {{ box-sizing: border-box; }}
+
+        body {{
+            background-color: var(--page);
+            color: var(--ink);
+            font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+        }}
+
+        h1, h2, h3, h4, h5 {{
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }}
+
+        .card {{
+            background-color: var(--paper) !important;
+            border: 1px solid var(--line) !important;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }}
+
+        .card-header {{
+            background-color: var(--line-soft) !important;
+            border-bottom: 1px solid var(--line) !important;
+            color: var(--ink-soft) !important;
+            font-family: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }}
+
+        .list-group-item {{
+            background-color: var(--paper) !important;
+            border-color: var(--line-soft) !important;
+            color: var(--ink) !important;
+            font-size: 13.5px;
+        }}
+
+        .list-group-item b {{ color: var(--ink) !important; }}
+
+        a {{ color: var(--accent); }}
+
+
+        .read-more {{color: var(--accent);}}
+
+        .bg-danger {{background-color: var(--fail-soft) !important;}}
+
+        .mono {{
+            font-family: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-variant-numeric: tabular-nums;
+        }}
+
+        .masthead {{
+            border-bottom: 1px solid var(--line);
+            padding: 8px 0 28px;
+            margin-bottom: 28px;
+        }}
+
+        .eyebrow {{
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12px;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin: 18px 0 10px;
+        }}
+
+        .masthead h1 {{
+            font-size: clamp(28px, 4vw, 38px);
+            margin: 0 0 8px;
+            line-height: 1.1;
+        }}
+
+        .meta-row {{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 28px;
+            margin-top: 18px;
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12.5px;
+            color: var(--ink-soft);
+        }}
+
+        .meta-row span b {{ color: var(--ink); font-weight: 500; }}
+
+        .summary-band {{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1px;
+            background: var(--line);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 0 0 28px;
+            box-shadow: var(--shadow);
+        }}
+
+        .stat {{
+            background: var(--paper);
+            padding: 18px 18px;
+        }}
+
+        .stat .n {{
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 26px;
+            font-weight: 600;
+            line-height: 1;
+            font-variant-numeric: tabular-nums;
+        }}
+
+        .stat .l {{
+            margin-top: 8px;
+            font-size: 11.5px;
+            color: var(--ink-soft);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }}
+
+        .stat.pass .n {{ color: var(--pass); }}
+        .stat.fail .n {{ color: var(--fail); }}
+        .stat.manual .n {{ color: var(--manual); }}
+
+        .section-label {{
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ink-soft);
+            margin: 0 0 12px;
+        }}
+
+        .pill {{
+            display: inline-block;
+            padding: 2px 9px;
+            border-radius: 100px;
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 10.5px;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }}
+
+        .pill-pass {{ background-color: var(--pass-soft); color: var(--pass); }}
+        .pill-fail {{ background-color: var(--fail-soft); color: var(--fail); }}
+        .pill-manual {{ background-color: var(--accent-soft); color: var(--accent); }}
+        .pill-muted {{ background-color: var(--manual-soft); color: var(--manual); }}
+
+        table.dataTable tbody tr.row-pass td:first-child {{ border-left: 3px solid var(--pass); }}
+        table.dataTable tbody tr.row-fail td:first-child {{ border-left: 3px solid var(--fail); }}
+        table.dataTable tbody tr.row-manual td:first-child {{ border-left: 3px solid var(--accent); }}
+        table.dataTable tbody tr.row-muted td:first-child {{ border-left: 3px solid var(--manual); }}
+
+        .report-footer {{
+            margin: 32px 0 12px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 11.5px;
+            color: var(--ink-soft);
+        }}
     </style>
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
@@ -449,72 +650,146 @@ def get_aws_html_header(args: list) -> str:
 
         .dataTable {{font-size: 14px;}}
 
-        .container-fluid {{font-size: 14px;}}
+        .container-fluid {{font-size: 14px; background-color: var(--page); color: var(--ink);}}
+
+        .wrap {{
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 28px 32px 64px;
+        }}
+
+        .table-wrap {{ overflow-x: auto; }}
 
         .float-left {{ float: left !important; max-width: 100%; }}
+
+        table.dataTable {{
+            font-family: "Source Serif 4", Georgia, serif;
+            border-collapse: collapse !important;
+        }}
+
+        table.dataTable thead th {{
+            background-color: var(--line-soft);
+            color: var(--ink-soft);
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--ink) !important;
+        }}
+
+        table.dataTable td, table.dataTable th {{
+            border-color: var(--line-soft) !important;
+            padding: 9px 10px;
+        }}
+
+        table.dataTable td:nth-child(5) {{
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12.5px;
+        }}
+
+        table.dataTable tbody tr {{
+            background-color: var(--paper) !important;
+            color: var(--ink);
+        }}
+
+        table.dataTable.stripe tbody tr.odd {{
+            background-color: var(--paper) !important;
+        }}
+
+        table.dataTable.stripe tbody tr.even {{
+            background-color: var(--line-soft) !important;
+        }}
+
+        table.dataTable tbody tr:hover {{
+            background-color: var(--accent-soft) !important;
+        }}
+
+        .dataTables_wrapper .dataTables_filter input,
+        .dataTables_wrapper .dataTables_length select {{
+            background-color: var(--paper);
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+        }}
+
+        .dataTables_wrapper .dataTables_info,
+        .dataTables_wrapper .dataTables_length,
+        .dataTables_wrapper .dataTables_length label,
+        .dataTables_wrapper .dataTables_filter,
+        .dataTables_wrapper .dataTables_filter label,
+        .dataTables_wrapper .dataTables_paginate {{
+            color: var(--ink-soft) !important;
+        }}
+
+        .dataTables_wrapper .dataTables_paginate .paginate_button {{
+            color: var(--ink-soft) !important;
+            border-color: transparent;
+        }}
+
+        .dataTables_wrapper .dataTables_paginate .paginate_button.current,
+        .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {{
+            background: var(--accent) !important;
+            color: var(--paper) !important;
+            border-color: var(--accent) !important;
+        }}
+
+        .dataTables_wrapper .dataTables_paginate .paginate_button:hover {{
+            background: var(--accent-soft) !important;
+            color: var(--ink) !important;
+            border-color: var(--line) !important;
+        }}
+
+        .dataTables_wrapper .dataTables_paginate .paginate_button.disabled,
+        .dataTables_wrapper .dataTables_paginate .paginate_button.disabled:hover {{
+            color: var(--line) !important;
+            background: transparent !important;
+            border-color: transparent !important;
+        }}
+
+        .dt-button, .dtsp-panesContainer {{
+            background-color: var(--paper) !important;
+            color: var(--ink) !important;
+            border-color: var(--line) !important;
+        }}
     </style>
     <title>Prowler - The Handy Cloud Security Tool</title>
     </head>
     <body>
     <div class="container-fluid">
-        <div class="row mt-3">
-        <div class="col-md-4">
-            <a href="https://github.com/prowler-cloud/prowler/"><img class="float-left card-img-left mt-4 mr-4 ml-4"
-                        src=https://raw.githubusercontent.com/prowler-cloud/prowler/dc7d2d5aeb92fdf12e8604f42ef6472cd3e8e889/docs/img/prowler-logo-black.png
-                        alt="prowler-logo"
-                        style="width: 15rem; height:auto;"/></a>
-            <div class="card">
-            <div class="card-header">
-                Report Information
+        <div class="wrap">
+
+        <header class="masthead">
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 16px;">
+                <a href="https://github.com/prowler-cloud/prowler/"><img
+                            src={square_logo_img}
+                            alt="prooflane-logo"
+                            style="width: 350px; height:auto; flex-shrink: 0;"/></a>
+                <p class="eyebrow" style="margin: 0; font-size: 11px; letter-spacing: 0.1em;">CLOUD SECURITY ASSESSMENT</p>
             </div>
-            <ul class="list-group list-group-flush">
-                <li class="list-group-item">
-                <div class="row">
-                    <div class="col-md-auto">
-                    <b>Version:</b> {prowler_version}
-                    </div>
-                </div>
-                </li>
-                <li class="list-group-item">
-                <b>Parameters used:</b> {redact_argv(args)}
-                </li>
-                <li class="list-group-item">
-                <b>Date:</b> {timestamp.isoformat()}
-                </li>
-            </ul>
+            <h1>Prooflane Report</h1>
+            <div class="meta-row">
+                <span>Version <b class="mono">{prowler_version}</b></span>
+                <span>Date <b class="mono">{timestamp.isoformat()}</b></span>
+                <span>Parameters <b class="mono">{redact_argv(args)}</b></span>
             </div>
-        </div>{aws_html_assessment_summary}
-            <div class="col-md-2">
-            <div class="card">
-                <div class="card-header">
-                    Assessment Overview
-                </div>
-                <ul class="list-group list-group-flush">
-                    <li class="list-group-item">
-                        <b>Total Findings:</b> 30
-                    </li>
-                    <li class="list-group-item">
-                        <b>Passed:</b> 25
-                    </li>
-                    <li class="list-group-item">
-                        <b>Passed (Muted):</b> 20
-                    </li>
-                    <li class="list-group-item">
-                        <b>Failed:</b> 5
-                    </li>
-                    <li class="list-group-item">
-                        <b>Failed (Muted):</b> 5
-                    </li>
-                    <li class="list-group-item">
-                        <b>Total Resources:</b> 1
-                    </li>
-                </ul>
-            </div>
+        </header>
+
+        <section class="summary-band" aria-label="Assessment overview">
+            <div class="stat"><div class="n mono">30</div><div class="l">Total Findings</div></div>
+            <div class="stat pass"><div class="n mono">25</div><div class="l">Passed</div></div>
+            <div class="stat pass"><div class="n mono">20</div><div class="l">Passed (Muted)</div></div>
+            <div class="stat fail"><div class="n mono">5</div><div class="l">Failed</div></div>
+            <div class="stat fail"><div class="n mono">5</div><div class="l">Failed (Muted)</div></div>
+            <div class="stat"><div class="n mono">1</div><div class="l">Total Resources</div></div>
+        </section>
+
+        <p class="section-label">Provider Details</p>
+        <div class="row">{aws_html_assessment_summary}
         </div>
-        </div>
-        </div>
-        <div class="row-mt-3">
-        <div class="col-md-12">
+
+        <p class="section-label" style="margin-top:28px;">Findings</p>
+        <div class="table-wrap">
             <table class="table compact stripe row-border ordering" id="findingsTable" data-order='[[ 5, "asc" ]]' data-page-length='100'>
             <thead class="thead-light">
                 <tr>
@@ -536,11 +811,19 @@ def get_aws_html_header(args: list) -> str:
     return aws_html_header
 
 
-html_footer = """
+html_footer = (
+    f"""
             </tbody>
             </table>
         </div>
-    </div>
+
+        <footer class="report-footer">
+            Generated by Prooflane {prowler_version} &middot; {timestamp.isoformat()}
+        </footer>
+
+        </div>
+    </div>"""
+    + """
     <!-- Table search and paginator -->
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
@@ -676,6 +959,7 @@ html_footer = """
 
 </html>
 """
+)
 
 
 def _setup_aws_xss(provider, payload):

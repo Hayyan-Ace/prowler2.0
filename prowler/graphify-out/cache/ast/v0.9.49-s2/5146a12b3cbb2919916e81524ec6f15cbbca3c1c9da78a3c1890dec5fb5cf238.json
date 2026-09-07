@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_azure_services_storage_storage_default_network_access_rule_is_denied_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/storage/storage_default_network_access_rule_is_denied/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

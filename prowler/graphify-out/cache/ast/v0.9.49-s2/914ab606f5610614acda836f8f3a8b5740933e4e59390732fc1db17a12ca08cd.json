@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_oraclecloud_services_identity_identity_no_resources_in_root_compartment_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/oraclecloud/services/identity/identity_no_resources_in_root_compartment/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

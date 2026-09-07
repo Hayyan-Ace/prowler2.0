@@ -50,7 +50,7 @@ class CloudflareOutputOptions(ProviderOutputOptions):
                 else identity.email or "cloudflare"
             )
             self.output_filename = (
-                f"prowler-output-{account_fragment}-{output_file_timestamp}"
+                f"prooflane-output-{account_fragment}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

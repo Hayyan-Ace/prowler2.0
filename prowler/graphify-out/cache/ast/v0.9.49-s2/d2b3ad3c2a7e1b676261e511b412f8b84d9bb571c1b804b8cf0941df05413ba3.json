@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_iam_iam_policy_no_full_access_to_kms_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/iam/iam_policy_no_full_access_to_kms/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

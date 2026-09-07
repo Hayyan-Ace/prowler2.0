@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_cognito_cognito_user_pool_deletion_protection_enabled_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/cognito/cognito_user_pool_deletion_protection_enabled/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

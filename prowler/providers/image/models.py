@@ -16,6 +16,6 @@ class ImageOutputOptions(ProviderOutputOptions):
 
         # If --output-filename is not specified, build a default name
         if not getattr(arguments, "output_filename", None):
-            self.output_filename = f"prowler-output-image-{output_file_timestamp}"
+            self.output_filename = f"prooflane-output-image-{output_file_timestamp}"
         else:
             self.output_filename = arguments.output_filename

@@ -46,11 +46,11 @@ class NHNOutputOptions(ProviderOutputOptions):
             # If tenant_id exists, include it in the filename (e.g., prowler-output-nhn-<tenant_id>-20230101)
             if identity.tenant_id:
                 self.output_filename = (
-                    f"prowler-output-nhn-{identity.tenant_id}-{output_file_timestamp}"
+                    f"prooflane-output-nhn-{identity.tenant_id}-{output_file_timestamp}"
                 )
             # Otherwise just 'prowler-output-nhn-<timestamp>'
             else:
-                self.output_filename = f"prowler-output-nhn-{output_file_timestamp}"
+                self.output_filename = f"prooflane-output-nhn-{output_file_timestamp}"
         # If --output-filename was explicitly given, respect that
         else:
             self.output_filename = arguments.output_filename

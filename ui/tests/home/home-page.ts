@@ -41,7 +41,7 @@ export class HomePage extends BasePage {
     this.overviewSection = page.locator('[data-testid="overview-section"]');
 
     // UI elements - the sidebar logo is the home link's accessible content.
-    this.logo = page.getByRole("link", { name: "Prowler home" });
+    this.logo = page.getByRole("link", { name: "Prooflane home" });
   }
 
   // Navigation methods

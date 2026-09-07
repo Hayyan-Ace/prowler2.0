@@ -69,7 +69,7 @@ export class SignInPage extends BasePage {
 
     // UI elements - ProwlerBrand exposes the deployed brand variant as an image.
     this.logo = page.getByRole("img", {
-      name: /^Prowler (Cloud|Local Server)$/,
+      name: /^Prooflane (Cloud|Local Server)$/,
     });
     // Use text matching with exact=true to avoid matching other elements
     this.pageTitle = page.getByText("Welcome back", { exact: true });
@@ -159,7 +159,7 @@ export class SignInPage extends BasePage {
 
   // Validation and assertion methods
   async verifyPageLoaded(): Promise<void> {
-    await expect(this.page).toHaveTitle(/Prowler/);
+    await expect(this.page).toHaveTitle(/Prooflane/);
     await expect(this.logo).toBeVisible();
     await expect(this.pageTitle).toBeVisible();
     await expect(this.pageTitle).toHaveText("Welcome back");

@@ -109,7 +109,7 @@ class OpenStackOutputOptions(ProviderOutputOptions):
                 identity.project_name if identity.project_name else identity.project_id
             )
             self.output_filename = (
-                f"prowler-output-{project_identifier}-{output_file_timestamp}"
+                f"prooflane-output-{project_identifier}-{output_file_timestamp}"
             )
         else:
             self.output_filename = arguments.output_filename

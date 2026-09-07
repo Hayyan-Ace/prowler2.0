@@ -1,5 +1,10 @@
 # Prowler UI - AI Agent Ruleset
 
+# graphify
+
+- **graphify** (`.claude/skills/graphify/SKILL.md`) - any input to knowledge graph. Trigger: `/graphify`
+  When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else. Always check the root of the session to see if there is a graphify-out folder with the knowledge for you to use.
+
 > **Skills Reference**: For detailed patterns, use these skills:
 >
 > - [`prowler-ui`](../skills/prowler-ui/SKILL.md) - Prowler-specific UI patterns

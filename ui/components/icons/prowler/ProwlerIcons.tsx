@@ -8,14 +8,14 @@ import { IconSvgProps } from "../../../types/index";
 
 const PROWLER_BRAND = {
   CLOUD: {
-    name: "Prowler Cloud",
-    lightLogo: "/logos/prowler-cloud-light.svg",
-    darkLogo: "/logos/prowler-cloud-dark.svg",
+    name: "Prooflane Cloud",
+    lightLogo: "/logos/prooflane-logo.png",
+    darkLogo: "/logos/prooflane-logo.png",
   },
   LOCAL_SERVER: {
-    name: "Prowler Local Server",
-    lightLogo: "/logos/prowler-local-server-light.svg",
-    darkLogo: "/logos/prowler-local-server-dark.svg",
+    name: "Prooflane Local Server",
+    lightLogo: "/logos/prooflane-logo.png",
+    darkLogo: "/logos/prooflane-logo.png",
   },
 } as const;
 
@@ -37,18 +37,9 @@ export const ProwlerBrand = ({ className }: ProwlerBrandProps) => {
         alt=""
         aria-hidden="true"
         width={200}
-        height={63.14}
+        height={70.5}
         unoptimized
-        className="col-start-1 row-start-1 h-auto w-full dark:hidden"
-      />
-      <Image
-        src={brand.darkLogo}
-        alt=""
-        aria-hidden="true"
-        width={200}
-        height={63.14}
-        unoptimized
-        className="col-start-1 row-start-1 hidden h-auto w-full dark:block"
+        className="col-start-1 row-start-1 h-auto w-full"
       />
     </span>
   );
@@ -86,25 +77,21 @@ export const ProwlerShort: React.FC<IconSvgProps> = ({
   size,
   width = 30,
   height,
-  ...props
-}) => (
-  <svg
-    className="text-black dark:text-white"
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 432.08 396.77"
-    fill="none"
-    height={size || height}
-    width={size || width}
-    color="evenodd"
-    {...props}
-  >
-    <path
-      className="cls-1"
-      d="M293.3.01H0s92.87,92.85,92.87,92.85v303.9h107.17v-153.68l34.48,34.49h58.78c76.52,0,138.78-62.26,138.78-138.78S369.82.01,293.3.01ZM293.3,170.4h-93.27v-63.21h93.27c17.43,0,31.6,14.18,31.6,31.6s-14.18,31.6-31.6,31.6Z"
-      fill="currentColor"
-      fillRule="evenodd"
-      clipRule="evenodd"
-      color="evenodd"
+  className,
+  style,
+}) => {
+  const actualWidth = size ?? (typeof width === "number" ? width : 30);
+  const actualHeight = size ?? (typeof height === "number" ? height : 30);
+
+  return (
+    <Image
+      src="/logos/prooflane-logo.png"
+      alt="Prooflane"
+      width={actualWidth}
+      height={actualHeight}
+      className={className}
+      style={{ ...style, objectFit: "contain" }}
+      unoptimized
     />
-  </svg>
-);
+  );
+};

@@ -48,6 +48,6 @@ class E2eNetworksOutputOptions(ProviderOutputOptions):
             not hasattr(arguments, "output_filename")
             or arguments.output_filename is None
         ):
-            self.output_filename = f"prowler-output-e2enetworks-{identity.project_id}-{output_file_timestamp}"
+            self.output_filename = f"prooflane-output-e2enetworks-{identity.project_id}-{output_file_timestamp}"
         else:
             self.output_filename = arguments.output_filename

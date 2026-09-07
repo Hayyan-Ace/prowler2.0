@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_azure_services_defender_defender_additional_email_configured_with_a_security_contact_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/defender/defender_additional_email_configured_with_a_security_contact/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

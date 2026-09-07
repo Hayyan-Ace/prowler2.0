@@ -56,7 +56,7 @@ describe("OverviewBanner", () => {
 
     // Then
     const link = screen.getByRole("link", {
-      name: /Connect all your agents to Prowler Cloud/,
+      name: /Connect all your agents to Prooflane Cloud/,
     });
     expect(link).toHaveAttribute("href", DOCS_URLS.AI_AGENTS);
     expect(link).toHaveAttribute("target", "_blank");
@@ -77,7 +77,7 @@ describe("OverviewBanner", () => {
 
     // Then
     const link = screen.getByRole("link", {
-      name: /Connect all your agents to Prowler Cloud/,
+      name: /Connect all your agents to Prooflane Cloud/,
     });
     const gradient = link.querySelector(".overview-banner-gradient");
     expect(gradient).toHaveClass("overview-banner-gradient-agents");

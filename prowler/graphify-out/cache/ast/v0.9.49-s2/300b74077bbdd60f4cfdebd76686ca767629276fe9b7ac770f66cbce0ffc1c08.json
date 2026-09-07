@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_azure_services_monitor_monitor_alert_create_update_public_ip_address_rule_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/azure/services/monitor/monitor_alert_create_update_public_ip_address_rule/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}

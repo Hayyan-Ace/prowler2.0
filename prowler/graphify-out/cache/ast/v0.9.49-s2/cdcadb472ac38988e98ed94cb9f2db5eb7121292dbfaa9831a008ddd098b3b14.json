@@ -1,1 +1,0 @@
-{"nodes": [{"id": "$graphify-root$_providers_aws_services_s3_s3_bucket_no_mfa_delete_init_py", "label": "__init__.py", "file_type": "code", "source_file": "providers/aws/services/s3/s3_bucket_no_mfa_delete/__init__.py", "source_location": "L1"}], "edges": [], "raw_calls": []}
