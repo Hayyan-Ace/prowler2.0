@@ -80,6 +80,7 @@ from tasks.jobs.report import (
     _cleanup_stale_tmp_output_directories,
     generate_compliance_reports_job,
 )
+from tasks.jobs.reports import generate_scan_report_pdf
 from tasks.jobs.scan import (
     aggregate_attack_surface,
     aggregate_daily_severity,
@@ -949,6 +950,18 @@ def generate_outputs_task(scan_id: str, provider_id: str, tenant_id: str):
                     writer.transform(fos, compliance_obj, name)
                 writer.batch_write_data_to_file()
                 writer._data.clear()
+
+    try:
+        generate_scan_report_pdf(
+            output_path=f"{out_dir}.pdf",
+            provider_obj=provider_obj,
+            prowler_provider=prowler_provider,
+            scan_summary=scan_summary,
+            tenant_id=tenant_id,
+            scan_id=scan_id,
+        )
+    except Exception:
+        logger.exception(f"Failed to generate PDF report for scan {scan_id}")
 
     compressed = _compress_output_files(out_dir)
 

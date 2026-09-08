@@ -99,6 +99,7 @@ from .csa import CSAReportGenerator
 from .ens import ENSReportGenerator
 from .nis2 import NIS2ReportGenerator
 from .provider_metadata import build_provider_metadata
+from .scan_report import generate_scan_report_pdf
 from .threatscore import ThreatScoreReportGenerator
 
 __all__ = [
@@ -108,6 +109,7 @@ __all__ = [
     "RequirementData",
     "build_provider_metadata",
     "create_pdf_styles",
+    "generate_scan_report_pdf",
     "get_requirement_metadata",
     # Framework-specific generators
     "ThreatScoreReportGenerator",

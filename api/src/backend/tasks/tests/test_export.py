@@ -32,6 +32,24 @@ class TestOutputs:
         with zipfile.ZipFile(zip_path, "r") as zipf:
             assert "output/result.csv" in zipf.namelist()
 
+    def test_compress_output_files_includes_pdf(self, tmpdir):
+        """``_compress_output_files`` is format-agnostic: whatever files sit
+        in the output directory — including a scan PDF written separately by
+        ``generate_outputs_task`` — end up in the resulting zip."""
+        base_tmp = Path(str(tmpdir.mkdir("compress_output_pdf")))
+        output_dir = base_tmp / "output"
+        output_dir.mkdir()
+        (output_dir / "result.csv").write_text("data")
+        (output_dir / "result.pdf").write_bytes(b"%PDF-1.4 dummy pdf content")
+
+        zip_path = _compress_output_files(str(output_dir))
+
+        assert zip_path.endswith(".zip")
+        assert os.path.exists(zip_path)
+        with zipfile.ZipFile(zip_path, "r") as zipf:
+            assert "output/result.csv" in zipf.namelist()
+            assert "output/result.pdf" in zipf.namelist()
+
     @patch("tasks.jobs.export.boto3.client")
     @patch("tasks.jobs.export.settings")
     def test_get_s3_client_success(self, mock_settings, mock_boto_client):

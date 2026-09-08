@@ -118,6 +118,30 @@ def _register_fonts() -> None:
         )
     )
 
+    # Statically instanced (fontTools varLib.instancer, wght=700,
+    # updateFontNames=True) from Google Fonts' Plus Jakarta Sans variable
+    # font (SIL OFL 1.1) — the upstream repo only ships the variable font,
+    # no static per-weight files. `updateFontNames=True` matters: without
+    # it, the instanced font keeps the *same* internal PostScript name as
+    # the Regular weight, which makes ReportLab/PDF viewers unable to tell
+    # the two embedded font programs apart, so `<b>` silently renders as
+    # regular weight instead of erroring.
+    pdfmetrics.registerFont(
+        TTFont(
+            "PlusJakartaSans-Bold",
+            os.path.join(fonts_dir, "PlusJakartaSans-Bold.ttf"),
+        )
+    )
+    # Without this, ReportLab's `<b>`/`<strong>` Paragraph markup has no
+    # font to switch to and silently keeps rendering the regular weight.
+    pdfmetrics.registerFontFamily(
+        "PlusJakartaSans",
+        normal="PlusJakartaSans",
+        bold="PlusJakartaSans-Bold",
+        italic="PlusJakartaSans",
+        boldItalic="PlusJakartaSans-Bold",
+    )
+
     pdfmetrics.registerFont(
         TTFont(
             "FiraCode",
